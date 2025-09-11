@@ -6,12 +6,12 @@ Incluye una interfaz moderna estilo Netflix con modales para ver detalles de cad
 ---
 
 ## ✨ Características
-![Pantalla principal](img/principal.png.png)
+![Pantalla principal](img/principal.png)
 
 - 🎥 **Películas populares** cargadas automáticamente desde la API.
 - 🔍 **Buscador interactivo** que permite buscar por título (funciona con botón o tecla Enter).
 
-![Modal de película](img/principal.png.png)
+![Modal de película](img/principal.png)
 
 - 📑 **Modal con información detallada** de la película seleccionada:
   - Póster
