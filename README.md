@@ -41,7 +41,7 @@ Incluye una interfaz moderna estilo Netflix con modales para ver detalles de cad
    git clone https://github.com/YasminTorresDesign/api-JavaScript-peliculas.git
 2. Entra a la carpeta del proyecto:
     ```bash
-    cd movie-app
+    cd api-JavaScript-peliculas
 3. Abre el archivo index.html en tu navegador favorito.
 (no requiere servidor, solo conexión a internet para la API)
 
