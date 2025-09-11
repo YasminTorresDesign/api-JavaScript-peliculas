@@ -1,4 +1,65 @@
 <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">🎬  Movie<span>App</span></div>
+    <nav class="nav">
+      <ul>
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Populares</a></li>
+        <li><a href="#">Tendencias</a></li>
+      </ul>
+    </nav>
+    <div class="search-container">
+      <input type="text" id="searchInput" placeholder="Buscar película...">
+      <button id="searchBtn">🔍</button>
+    </div>
+  </header>
+
+  <!-- Contenido principal -->
+  <main>
+    <section>
+      <h2 class="section-title">Películas populares</h2>
+      <div id="mainMovies" class="movies-grid"></div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Resultados de búsqueda</h2>
+      <div id="movieResults" class="movies-grid"></div>
+    </section>
+  </main>
+
+  <!-- Paginación -->
+  <div class="paginacion">
+    <button id="prev">⬅️ Anterior</button>
+    <button id="next">Siguiente ➡️</button>
+  </div>
+
+  <!-- Modal -->
+  <div id="movieModal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal" class="close">&times;</span>
+      <img id="modalPoster" class="modal-poster" src="" alt="">
+      <h2 id="modalTitle"></h2>
+      <p id="modalOverview"></p>
+      <p><strong>Fecha:</strong> <span id="modalDate"></span></p>
+      <p><strong>⭐ Calificación:</strong> <span id="modalRating"></span></p>
+      <div id="modalTrailer"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+<!-- <!DOCTYPE html>
 <html lang="en">
 <head>
 	<meta charset="UTF-8">
@@ -8,10 +69,44 @@
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet">
 	<link rel="stylesheet" href="estilos.css">
-	<title>Sitio de peliculas</title>
+	<title>🎬 MovieFinder</title>
+	<link rel="icon" href="img/" type="image/png">
 </head>
 <body>
+	<header class="header">
+		<div class="logo">
+			🎬 <span>MovieFinder</span>
+		</div>
+
+		<nav class="nav">
+			<ul>
+				<li><a href="#" data-category="popular">Populares</a></li>
+				<li><a href="#" data-category="top_rated">Mejor valoradas</a></li>
+				<li><a href="#" data-category="upcoming">Próximos estrenos</a></li>
+				<li><a href="#" data-category="now_playing">En cines</a></li>
+			</ul>
+		</nav>
+
+		<div class="search-container">
+			<input 
+			type="text" 
+			id="searchInput" 
+			placeholder="Buscar películas..." 
+			/>
+			<button id="searchBtn">🔍</button>
+		</div>
+	</header>
+
 	<div class="contenedor" id="contenedor"></div>
+
+	<main id="mainMovies" class="movies-grid"></main>
+
+
+	<main>
+  		<section id="movieResults" class="movie-grid"></section>
+	</main>	
+
+
 
 	<div class="paginacion">
 		<button id="btnAnterior">Anterior</button>
@@ -20,4 +115,4 @@
 
 	<script src="app.js"></script>
 </body>
-</html>
+</html> -->
