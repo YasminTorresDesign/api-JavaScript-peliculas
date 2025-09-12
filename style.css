@@ -17,59 +17,54 @@ body {
   justify-content: space-between;
   align-items: center;
   background-color: #141414;
-  padding: 15px 30px;
+  padding: 10px 20px;
   position: sticky;
   top: 0;
   z-index: 1000;
 }
 
 .logo {
-  font-size: 1.5rem;
-  font-weight: bold;
   display: flex;
   align-items: center;
   gap: 5px;
-  cursor: pointer;
+  text-decoration: none;
   color: #fff;
+  font-weight: bold;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.logo svg {
+  fill: #e50914; /* rojo estilo Netflix */
+}
+
+.logo-text {
+  display: inline;
 }
 
 .logo span {
-  color: #e50914;
-}
-
-.nav ul {
-  display: flex;
-  gap: 20px;
-  list-style: none;
-}
-
-.nav a {
   color: #fff;
-  text-decoration: none;
-  transition: color 0.3s ease;
-}
-
-.nav a:hover {
-  color: #e50914;
 }
 
 /* Buscador */
 .search-container {
+  flex: 1;
+  max-width: 400px;
+  margin: 0 15px;
   display: flex;
   align-items: center;
   background: #222;
   border-radius: 25px;
   overflow: hidden;
 }
-
 .search-container input {
+  flex: 1;
   border: none;
   padding: 8px 12px;
   outline: none;
   background: transparent;
   color: #fff;
 }
-
 .search-container button {
   background: #e50914;
   border: none;
@@ -77,6 +72,74 @@ body {
   cursor: pointer;
   color: #fff;
   font-size: 1rem;
+}
+
+/* Botón hamburguesa */
+.menu-toggle {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1.5rem;
+  cursor: pointer;
+  display: none;
+}
+
+/* Menú de navegación */
+.nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+.nav a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.nav a:hover {
+  color: #e50914;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .logo-text {
+    display: none; /* ocultar texto del logo */
+  }
+
+  .menu-toggle {
+    display: block; /* mostrar botón hamburguesa */
+  }
+
+  .nav {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background: #141414;
+    width: 200px;
+    padding: 15px;
+    border-radius: 0 0 0 12px;
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav ul {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav.show {
+    display: flex;
+  }
+}
+
+.search-btn svg, .menu-btn svg {
+  fill: #fff;
+  transition: transform 0.2s ease;
+}
+
+.search-btn:hover svg, .menu-btn:hover svg {
+  transform: scale(1.1);
+  fill: #e50914;
 }
 
 /* Secciones */

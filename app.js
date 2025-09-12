@@ -12,8 +12,22 @@ const searchBtn = document.getElementById("searchBtn");
 const movieResults = document.getElementById("movieResults");
 const mainMovies = document.getElementById("mainMovies");
 
-// const mainSection = document.querySelector("section:first-of-type"); 
-// const searchSection = document.querySelector("section:nth-of-type(2)");
+
+const menuToggle = document.getElementById("menuToggle");
+const navMenu = document.getElementById("navMenu");
+
+// mostrar menú hamburguesa cuando se hace clic 
+menuToggle.addEventListener("click", () => {
+  navMenu.classList.toggle("show");
+});
+
+// Cerrar menú hamburguesa cuando se hace clic en un enlace
+document.querySelectorAll("#navMenu a").forEach(link => {
+  link.addEventListener("click", () => {
+    navMenu.classList.remove("show");
+  });
+});
+
 
 // --- Fetch genérico ---
 async function fetchData(endpoint) {
@@ -58,39 +72,6 @@ async function loadMovies(page = 1, category = currentCategory) {
 }
 
 // --- Buscar y mostrar en modal ---
-// async function searchAndOpenModal(query) {
-//   const data = await fetchData(`/search/movie?query=${encodeURIComponent(query)}`);
-//   if (data && data.results.length > 0) {
-//     const firstMovie = data.results[0];
-//     openModal(firstMovie); // abre modal con la primera coincidencia
-//   } else {
-//     alert("No se encontró ninguna película 😕");
-//   }
-// }
-
-// // --- Buscar y mostrar en modal ---
-// async function searchAndOpenModal(query) {
-//   const data = await fetchData(`/search/movie?query=${encodeURIComponent(query)}`);
-//   const trailerContainer = document.getElementById("modalTrailer");
-
-//   if (data && data.results.length > 0) {
-//     const firstMovie = data.results[0];
-//     openModal(firstMovie); // abre modal con la primera coincidencia
-//   } else {
-//     // Mostrar modal vacío con mensaje de "sin resultados"
-//     document.getElementById("modalPoster").src = "https://via.placeholder.com/500x750?text=Sin+Imagen";
-//     document.getElementById("modalTitle").textContent = "Sin resultados 😕";
-//     document.getElementById("modalOverview").textContent = "No encontramos ninguna película que coincida con tu búsqueda.";
-//     document.getElementById("modalDate").textContent = "-";
-//     document.getElementById("modalRating").textContent = "-";
-//     trailerContainer.innerHTML = "<p>No hay tráiler disponible.</p>";
-
-//     modal.style.display = "block";
-//     setTimeout(() => modal.classList.add("show"), 10);
-//   }
-// }
-
-// --- Buscar y mostrar en modal ---
 async function searchAndOpenModal(query) {
   const data = await fetchData(`/search/movie?query=${encodeURIComponent(query)}`);
   const trailerContainer = document.getElementById("modalTrailer");
@@ -98,27 +79,6 @@ async function searchAndOpenModal(query) {
   if (data && data.results.length > 0) {
     const firstMovie = data.results[0];
     openModal(firstMovie); // abre modal con la primera coincidencia
-	// }else {
-	// // --- Modal especial para "sin resultados"
-	// document.getElementById("modalPoster").src = "https://via.placeholder.com/500x750?text=😕";
-	// document.getElementById("modalTitle").textContent = "Sin resultados";
-	// document.getElementById("modalOverview").textContent = "No encontramos ninguna película que coincida con tu búsqueda. Intenta con otro nombre 🎬";
-	// document.getElementById("modalDate").textContent = "-";
-	// document.getElementById("modalRating").textContent = "-";
-
-	// trailerContainer.innerHTML = "<p style='color:#ccc; text-align:center;'>No hay tráiler disponible</p>";
-
-	// modal.classList.add("no-results");
-	// modal.style.display = "block";
-	// setTimeout(() => modal.classList.add("show"), 10);
-
-	// // --- Vibrar el buscador ---
-	// const searchBox = document.querySelector(".search-container");
-	// searchBox.classList.add("shake");
-	// setTimeout(() => searchBox.classList.remove("shake"), 400); // quitar después de la animación
-	// }
-
-
   } else {
     // --- Modal especial para "sin resultados"
     document.getElementById("modalPoster").src = "https://via.placeholder.com/500x750?text=😕";

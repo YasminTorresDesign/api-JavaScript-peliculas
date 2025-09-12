@@ -10,9 +10,13 @@
 <body>
   <!-- Header -->
   <header class="header">
-    <!-- <div class="logo">🎬  Movie<span>App</span></div> -->
-	 <a href="#" class="logo">🎬  Movie<span>App</span></span></a>
-    <nav class="nav">
+    <a href="#" class="logo">
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M3 6h18v12H3V6zm16 10V8H5v8h14zM4 4h2v2H4V4zm3 0h2v2H7V4zm3 0h2v2h-2V4zm3 0h2v2h-2V4zm3 0h2v2h-2V4zm3 0h2v2h-2V4z"/>
+      </svg>
+      <span class="logo-text">Movie App</span>
+    </a>
+    <nav class="nav" id="navMenu">
       <ul>
         <li><a href="#">Inicio</a></li>
         <li><a href="#">Populares</a></li>
@@ -21,8 +25,19 @@
     </nav>
     <div class="search-container">
       <input type="text" id="searchInput" placeholder="Buscar película...">
-      <button id="searchBtn">🔍</button>
+      <button id="searchBtn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M10 2a8 8 0 105.293 14.293l4.707 4.707 1.414-1.414-4.707-4.707A8 8 0 0010 2zm0 2a6 6 0 110 12A6 6 0 0110 4z"/>
+        </svg>
+      </button>
     </div>
+     <!-- Botón hamburguesa -->
+    <button class="menu-toggle" id="menuToggle">
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/>
+      </svg>
+    </button>
+
   </header>
 
   <!-- Contenido principal -->
@@ -61,60 +76,3 @@
 </body>
 </html>
 
-<!-- <!DOCTYPE html>
-<html lang="en">
-<head>
-	<meta charset="UTF-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet">
-	<link rel="stylesheet" href="estilos.css">
-	<title>🎬 MovieFinder</title>
-	<link rel="icon" href="img/" type="image/png">
-</head>
-<body>
-	<header class="header">
-		<div class="logo">
-			🎬 <span>MovieFinder</span>
-		</div>
-
-		<nav class="nav">
-			<ul>
-				<li><a href="#" data-category="popular">Populares</a></li>
-				<li><a href="#" data-category="top_rated">Mejor valoradas</a></li>
-				<li><a href="#" data-category="upcoming">Próximos estrenos</a></li>
-				<li><a href="#" data-category="now_playing">En cines</a></li>
-			</ul>
-		</nav>
-
-		<div class="search-container">
-			<input 
-			type="text" 
-			id="searchInput" 
-			placeholder="Buscar películas..." 
-			/>
-			<button id="searchBtn">🔍</button>
-		</div>
-	</header>
-
-	<div class="contenedor" id="contenedor"></div>
-
-	<main id="mainMovies" class="movies-grid"></main>
-
-
-	<main>
-  		<section id="movieResults" class="movie-grid"></section>
-	</main>	
-
-
-
-	<div class="paginacion">
-		<button id="btnAnterior">Anterior</button>
-		<button id="btnSiguiente">Siguiente</button>
-	</div>
-
-	<script src="app.js"></script>
-</body>
-</html> -->
